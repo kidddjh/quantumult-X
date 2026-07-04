@@ -1,0 +1,49 @@
+# VK (Russia) Remote Filter for Quantumult X
+# Source: v2fly/domain-list-community
+# Updated: 2026-07-04
+# Note: Ads & tracking domains removed
+
+# === Main Services ===
+DOMAIN-SUFFIX,mvk.com,🇷🇺RU
+DOMAIN-SUFFIX,vk.cc,🇷🇺RU
+DOMAIN-SUFFIX,vk.com,🇷🇺RU
+DOMAIN-SUFFIX,vk.design,🇷🇺RU
+DOMAIN-SUFFIX,vk.link,🇷🇺RU
+DOMAIN-SUFFIX,vk.ru,🇷🇺RU
+DOMAIN-SUFFIX,vkontakte.com,🇷🇺RU
+DOMAIN-SUFFIX,vkontakte.ru,🇷🇺RU
+
+# === Instant Messaging ===
+DOMAIN-SUFFIX,vk.me,🇷🇺RU
+DOMAIN-SUFFIX,vkmessenger.app,🇷🇺RU
+DOMAIN-SUFFIX,vkmessenger.com,🇷🇺RU
+
+# === VK Pay ===
+DOMAIN-SUFFIX,vkpay.app,🇷🇺RU
+DOMAIN-SUFFIX,vkpay.com,🇷🇺RU
+DOMAIN-SUFFIX,vkpay.io,🇷🇺RU
+DOMAIN-SUFFIX,vkpay.ru,🇷🇺RU
+
+# === CDN / Resources ===
+DOMAIN-SUFFIX,cdn-vk.net,🇷🇺RU
+DOMAIN-SUFFIX,cdn-vk.ru,🇷🇺RU
+DOMAIN-SUFFIX,userapi.com,🇷🇺RU
+DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
+DOMAIN-SUFFIX,vk-cdn.me,🇷🇺RU
+DOMAIN-SUFFIX,vk-cdn.net,🇷🇺RU
+DOMAIN-SUFFIX,vk-portal.net,🇷🇺RU
+DOMAIN-SUFFIX,vkcache.com,🇷🇺RU
+DOMAIN-SUFFIX,vkcdnservice.com,🇷🇺RU
+DOMAIN-SUFFIX,vkcloud-static.ru,🇷🇺RU
+DOMAIN-SUFFIX,vktech-static.ru,🇷🇺RU
+DOMAIN-SUFFIX,vkuser.net,🇷🇺RU
+DOMAIN-SUFFIX,vkusercdn.ru,🇷🇺RU
+DOMAIN-SUFFIX,vkuserphoto.ru,🇷🇺RU
+DOMAIN-SUFFIX,vkuseraudio.com,🇷🇺RU
+DOMAIN-SUFFIX,vkuseraudio.net,🇷🇺RU
+DOMAIN-SUFFIX,vkuseraudio.ru,🇷🇺RU
+DOMAIN-SUFFIX,vkuserlive.com,🇷🇺RU
+DOMAIN-SUFFIX,vkuserlive.net,🇷🇺RU
+DOMAIN-SUFFIX,vkuservideo.com,🇷🇺RU
+DOMAIN-SUFFIX,vkuservideo.net,🇷🇺RU
+DOMAIN-SUFFIX,vkuservideo.ru,🇷🇺RU

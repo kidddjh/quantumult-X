@@ -62,3 +62,8 @@ DOMAIN-SUFFIX,vkusercdn.ru,🇷🇺RU
 DOMAIN-SUFFIX,vkuser.net,🇷🇺RU
 DOMAIN-SUFFIX,userapi.com,🇷🇺RU
 DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
+DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
+DOMAIN-SUFFIX,vk-cdn.me,🇷🇺RU
+DOMAIN-SUFFIX,vk-cdn.net,🇷🇺RU
+IP-CIDR,5.61.16.0/21,🇷🇺RU,no-resolve
+IP-CIDR,5.61.23.0/24,🇷🇺RU,no-resolve

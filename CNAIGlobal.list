@@ -1,1 +1,103 @@
+# 中国 AI 厂商 token 服务分流规则（Quantumult X 原生格式）
+# 核对日期：2026-12-15。域名均溯源各厂商官方文档；未核实域名不收录，见配套报告的未核实清单。
+# 共 46 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
+#
+# 使用方法：
+# 1. 把本文件放到可访问的 URL（或本地文件引用），在 QX 配置 [filter_remote] 段引用，例如：
+#    https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/CNAIGlobal.list, tag=CNAIGlobal, update-interval=86400, opt-parser=false, enabled=true
+# 2. 策略组名为 CNAIGlobal，须与你 QX 配置 [policy] 里的组名逐字一致。
+# 3. 顺序：QX 自上而下首次命中。本引用应排在 geoip, cn 直连与 final 兜底之前。
+# 4. 说明：QX 原生语法是 HOST / HOST-SUFFIX（大写为 blackmatrix7 等规则仓库的通用生成格式）；
+#    DOMAIN-SUFFIX 是 Surge/Clash 语法，QX 原生不认，除非经资源解析器转换。
+# 5. 若 Magpie 部署在服务器/NAS 上，本规则只影响手机端访问各厂商控制台与网关入口，
+#    不影响服务器到上游厂商的流量；服务器侧分流需在服务器或 Magpie 的 per-key proxy 设置里做。
 
+# ===== 智谱 GLM：国际 Z.AI 走代理 =====
+HOST-SUFFIX,z.ai,CNAIGlobal
+
+# ===== 月之暗面 Kimi：国际走代理 =====
+HOST-SUFFIX,api.moonshot.ai,CNAIGlobal
+HOST-SUFFIX,platform.kimi.ai,CNAIGlobal
+
+# ===== MiniMax：国际 .io 走代理 =====
+HOST-SUFFIX,api.minimax.io,CNAIGlobal
+HOST-SUFFIX,platform.minimax.io,CNAIGlobal
+
+# ===== 阶跃星辰 StepFun：国际 .ai 走代理 =====
+HOST-SUFFIX,api.stepfun.ai,CNAIGlobal
+HOST-SUFFIX,platform.stepfun.ai,CNAIGlobal
+
+# ===== 阿里云百炼/Qwen：新加坡·美西·香港走代理 =====
+HOST-SUFFIX,dashscope-intl.aliyuncs.com,CNAIGlobal
+HOST-SUFFIX,dashscope-us.aliyuncs.com,CNAIGlobal
+HOST-SUFFIX,cn-hongkong.dashscope.aliyuncs.com,CNAIGlobal
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,CNAIGlobal
+HOST-SUFFIX,modelstudio.console.alibabacloud.com,CNAIGlobal
+
+# ===== 字节火山方舟 / BytePlus：国际走代理 =====
+HOST-SUFFIX,ark.ap-southeast.bytepluses.com,CNAIGlobal
+HOST-SUFFIX,ai.byteplus.com,CNAIGlobal
+HOST-SUFFIX,console.byteplus.com,CNAIGlobal
+
+# ===== 腾讯 TokenHub：新加坡站走代理（人民币账户）=====
+HOST-SUFFIX,tokenhub-intl.tencentmaas.com,CNAIGlobal
+
+# ===== 讯飞星火/星辰 MaaS：全球站走代理 =====
+HOST-SUFFIX,global.xfyun.cn,CNAIGlobal
+
+# ===== 商汤 SenseNova：国际控制台走代理（国际 API 域名未核实，未收录）=====
+HOST-SUFFIX,platform.sensenova.ai,CNAIGlobal
+
+# ===== 硅基流动 SiliconFlow：国际 .com 走代理 =====
+HOST-SUFFIX,api.siliconflow.com,CNAIGlobal
+HOST-SUFFIX,cloud.siliconflow.com,CNAIGlobal
+HOST-SUFFIX,docs.siliconflow.com,CNAIGlobal
+
+# ===== Novita AI（出海站）=====
+HOST-SUFFIX,novita.ai,CNAIGlobal
+
+# ===== 优刻得 UCloud AstraFlow：海外走代理 =====
+HOST-SUFFIX,umodelverse.ai,CNAIGlobal
+HOST-SUFFIX,astraflow.scloudsg.com,CNAIGlobal
+
+# ===== 出海 AI 产品/软件（第 5 节报告）=====
+
+# 腾讯 WorkBuddy / CodeBuddy：国际站走代理 / 国内站直连
+HOST-SUFFIX,workbuddy.ai,CNAIGlobal
+HOST-SUFFIX,codebuddy.ai,CNAIGlobal
+
+# MiniMax global 产品：Agent/Code/Hailuo/Talkie 走代理，国内 Agent 直连
+HOST-SUFFIX,www.minimax.io,CNAIGlobal
+HOST-SUFFIX,agent.minimax.io,CNAIGlobal
+HOST-SUFFIX,code.minimax.io,CNAIGlobal
+HOST-SUFFIX,hailuoai.video,CNAIGlobal
+HOST-SUFFIX,talkie-ai.com,CNAIGlobal
+
+# 智谱 Z.AI 产品域名已被上方 z.ai 后缀规则覆盖，不重复添加
+
+# Kimi 产品：国际 kimi.ai 走代理 / 国内 kimi.com 直连
+HOST-SUFFIX,kimi.ai,CNAIGlobal
+
+# 阿里 Qwen 国际产品与 Coding Plan 国际端点走代理
+HOST-SUFFIX,qwen.ai,CNAIGlobal
+HOST-SUFFIX,coding-intl.dashscope.aliyuncs.com,CNAIGlobal
+
+# 字节出海产品：Trae / Coze / Dola 走代理
+HOST-SUFFIX,trae.ai,CNAIGlobal
+HOST-SUFFIX,coze.com,CNAIGlobal
+HOST-SUFFIX,dola.com,CNAIGlobal
+
+# 快手 Kling 国际版走代理（国内站域名未核实，未收录）
+HOST-SUFFIX,kling.ai,CNAIGlobal
+HOST-SUFFIX,klingai.com,CNAIGlobal
+
+# 生数 Vidu 国际版走代理
+HOST-SUFFIX,vidu.com,CNAIGlobal
+
+# PixVerse / Manus / Monica / Flowith / Genspark 走代理
+HOST-SUFFIX,pixverse.ai,CNAIGlobal
+HOST-SUFFIX,manus.im,CNAIGlobal
+HOST-SUFFIX,manus.ai,CNAIGlobal
+HOST-SUFFIX,monica.im,CNAIGlobal
+HOST-SUFFIX,flowith.io,CNAIGlobal
+HOST-SUFFIX,genspark.ai,CNAIGlobal

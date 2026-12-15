@@ -1,69 +1,74 @@
 # VK (Russia) Remote Filter for Quantumult X
-# Source: v2fly/domain-list-community
-# Updated: 2026-07-04
-# Note: Ads & tracking domains removed
+# Source: v2fly/domain-list-community (vk + mailru-group VK domains)
+# Updated: 2026-12-15
+# Note: Ads & tracking domains removed; QX native HOST-SUFFIX syntax, deduplicated
+# Usage: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/VK.list, tag=VK, update-interval=86400, opt-parser=false, enabled=true
+# Policy group must be named: 🇷🇺RU
+# Scope: VK social/video/music/messenger/pay + media CDN. Not whole VK Group (mail.ru, ok.ru, Dzen not included).
+# Voice/video calls use IP-based TURN/STUN; domain rules cannot cover them, keep a geoip RU fallback if calls matter.
 
 # === Main Services ===
-DOMAIN-SUFFIX,mvk.com,🇷🇺RU
-DOMAIN-SUFFIX,vk.cc,🇷🇺RU
-DOMAIN-SUFFIX,vk.com,🇷🇺RU
-DOMAIN-SUFFIX,vk.design,🇷🇺RU
-DOMAIN-SUFFIX,vk.link,🇷🇺RU
-DOMAIN-SUFFIX,vk.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkontakte.com,🇷🇺RU
-DOMAIN-SUFFIX,vkontakte.ru,🇷🇺RU
+HOST-SUFFIX,mvk.com,🇷🇺RU
+HOST-SUFFIX,vk.cc,🇷🇺RU
+HOST-SUFFIX,vk.com,🇷🇺RU
+HOST-SUFFIX,vk.design,🇷🇺RU
+HOST-SUFFIX,vk.link,🇷🇺RU
+HOST-SUFFIX,vk.ru,🇷🇺RU
+HOST-SUFFIX,vk.kz,🇷🇺RU
+HOST-SUFFIX,vkontakte.com,🇷🇺RU
+HOST-SUFFIX,vkontakte.ru,🇷🇺RU
+HOST-SUFFIX,vk.company,🇷🇺RU
+HOST-SUFFIX,vk.team,🇷🇺RU
 
-# === Instant Messaging ===
-DOMAIN-SUFFIX,vk.me,🇷🇺RU
-DOMAIN-SUFFIX,vkmessenger.app,🇷🇺RU
-DOMAIN-SUFFIX,vkmessenger.com,🇷🇺RU
+# === Instant Messaging / Apps ===
+HOST-SUFFIX,vk.me,🇷🇺RU
+HOST-SUFFIX,vkmessenger.app,🇷🇺RU
+HOST-SUFFIX,vkmessenger.com,🇷🇺RU
+HOST-SUFFIX,vkchat.app,🇷🇺RU
+HOST-SUFFIX,vk-apps.com,🇷🇺RU
+HOST-SUFFIX,vk-apps.ru,🇷🇺RU
+HOST-SUFFIX,vkclips.app,🇷🇺RU
+HOST-SUFFIX,vkgo.app,🇷🇺RU
+HOST-SUFFIX,vklive.app,🇷🇺RU
+
+# === VK Video / VK Play ===
+HOST-SUFFIX,vkvideo.ru,🇷🇺RU
+HOST-SUFFIX,vkplay.ru,🇷🇺RU
+HOST-SUFFIX,vkplay.live,🇷🇺RU
+HOST-SUFFIX,vkplay-arena.ru,🇷🇺RU
 
 # === VK Pay ===
-DOMAIN-SUFFIX,vkpay.app,🇷🇺RU
-DOMAIN-SUFFIX,vkpay.com,🇷🇺RU
-DOMAIN-SUFFIX,vkpay.io,🇷🇺RU
-DOMAIN-SUFFIX,vkpay.ru,🇷🇺RU
+HOST-SUFFIX,vkpay.app,🇷🇺RU
+HOST-SUFFIX,vkpay.com,🇷🇺RU
+HOST-SUFFIX,vkpay.io,🇷🇺RU
+HOST-SUFFIX,vkpay.ru,🇷🇺RU
 
 # === CDN / Resources ===
-DOMAIN-SUFFIX,cdn-vk.net,🇷🇺RU
-DOMAIN-SUFFIX,cdn-vk.ru,🇷🇺RU
-DOMAIN-SUFFIX,userapi.com,🇷🇺RU
-DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
-DOMAIN-SUFFIX,vk-cdn.me,🇷🇺RU
-DOMAIN-SUFFIX,vk-cdn.net,🇷🇺RU
-DOMAIN-SUFFIX,vk-portal.net,🇷🇺RU
-DOMAIN-SUFFIX,vkcache.com,🇷🇺RU
-DOMAIN-SUFFIX,vkcdnservice.com,🇷🇺RU
-DOMAIN-SUFFIX,vkcloud-static.ru,🇷🇺RU
-DOMAIN-SUFFIX,vktech-static.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuser.net,🇷🇺RU
-DOMAIN-SUFFIX,vkusercdn.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuserphoto.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuserlive.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuserlive.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.ru,🇷🇺RU
-# VK Video 俄罗斯分流
-DOMAIN-SUFFIX,vkvideo.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuservideo.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuserlive.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuserlive.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.com,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.net,🇷🇺RU
-DOMAIN-SUFFIX,vkuseraudio.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuserphoto.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkusercdn.ru,🇷🇺RU
-DOMAIN-SUFFIX,vkuser.net,🇷🇺RU
-DOMAIN-SUFFIX,userapi.com,🇷🇺RU
-DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
-DOMAIN-SUFFIX,userapi.ru,🇷🇺RU
-DOMAIN-SUFFIX,vk-cdn.me,🇷🇺RU
-DOMAIN-SUFFIX,vk-cdn.net,🇷🇺RU
-IP-CIDR,5.61.16.0/21,🇷🇺RU,no-resolve
-IP-CIDR,5.61.23.0/24,🇷🇺RU,no-resolve
+HOST-SUFFIX,cdn-vk.net,🇷🇺RU
+HOST-SUFFIX,cdn-vk.ru,🇷🇺RU
+HOST-SUFFIX,userapi.com,🇷🇺RU
+HOST-SUFFIX,userapi.ru,🇷🇺RU
+HOST-SUFFIX,userapi.org,🇷🇺RU
+HOST-SUFFIX,userapi.info,🇷🇺RU
+HOST-SUFFIX,vk-cdn.me,🇷🇺RU
+HOST-SUFFIX,vk-cdn.net,🇷🇺RU
+HOST-SUFFIX,vk-portal.net,🇷🇺RU
+HOST-SUFFIX,vkcache.com,🇷🇺RU
+HOST-SUFFIX,vkcdnservice.com,🇷🇺RU
+HOST-SUFFIX,vkcloud-static.ru,🇷🇺RU
+HOST-SUFFIX,vktech-static.ru,🇷🇺RU
+HOST-SUFFIX,vkuser.net,🇷🇺RU
+HOST-SUFFIX,vkusercdn.ru,🇷🇺RU
+HOST-SUFFIX,vkuserphoto.ru,🇷🇺RU
+HOST-SUFFIX,vkuseraudio.com,🇷🇺RU
+HOST-SUFFIX,vkuseraudio.net,🇷🇺RU
+HOST-SUFFIX,vkuseraudio.ru,🇷🇺RU
+HOST-SUFFIX,vkuserlive.com,🇷🇺RU
+HOST-SUFFIX,vkuserlive.net,🇷🇺RU
+HOST-SUFFIX,vkuservideo.com,🇷🇺RU
+HOST-SUFFIX,vkuservideo.net,🇷🇺RU
+HOST-SUFFIX,vkuservideo.ru,🇷🇺RU
+
+# === IP Ranges (partial) ===
+IP-CIDR,5.61.16.0/21,🇷🇺RU
+IP-CIDR,5.61.23.0/24,🇷🇺RU

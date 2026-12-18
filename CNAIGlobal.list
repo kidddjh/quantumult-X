@@ -1,6 +1,6 @@
 # 中国 AI 厂商 token 服务分流规则（Quantumult X 原生格式）
 # 核对日期：2026-12-15。域名均溯源各厂商官方文档；未核实域名不收录，见配套报告的未核实清单。
-# 共 46 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
+# 共 47 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
 #
 # 使用方法：
 # 1. 把本文件放到可访问的 URL（或本地文件引用），在 QX 配置 [filter_remote] 段引用，例如：
@@ -101,3 +101,6 @@ HOST-SUFFIX,manus.ai,CNAIGlobal
 HOST-SUFFIX,monica.im,CNAIGlobal
 HOST-SUFFIX,flowith.io,CNAIGlobal
 HOST-SUFFIX,genspark.ai,CNAIGlobal
+
+# 深势科技 Bohrium：AI for Science 科研平台，用户指定走代理（2026-12-18 加入）
+HOST-SUFFIX,bohrium.com,CNAIGlobal

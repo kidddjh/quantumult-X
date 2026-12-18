@@ -1,6 +1,6 @@
 # 中国 AI 厂商 token 服务分流规则（Quantumult X 原生格式）
 # 核对日期：2026-12-15。域名均溯源各厂商官方文档；未核实域名不收录，见配套报告的未核实清单。
-# 共 47 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
+# 共 54 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
 #
 # 使用方法：
 # 1. 把本文件放到可访问的 URL（或本地文件引用），在 QX 配置 [filter_remote] 段引用，例如：
@@ -104,3 +104,24 @@ HOST-SUFFIX,genspark.ai,CNAIGlobal
 
 # 深势科技 Bohrium：AI for Science 科研平台，用户指定走代理（2026-12-18 加入）
 HOST-SUFFIX,bohrium.com,CNAIGlobal
+
+# ===== 能用 Google 账号注册的中国 AI 国际站（2026-12-18 按用户标准补齐）=====
+
+# 阿里 Qoder 国际版：Google/GitHub 登录走代理（国内版 qoder.com.cn 直连）
+HOST-SUFFIX,qoder.com,CNAIGlobal
+HOST-SUFFIX,qoder.sh,CNAIGlobal
+
+# DeepSeek：chat 支持 Google 登录（大陆 IP 不支持 Google 登录）走代理
+HOST-SUFFIX,deepseek.com,CNAIGlobal
+
+# 昆仑万维 Skywork（天工国际版）：Google 登录走代理
+HOST-SUFFIX,skywork.ai,CNAIGlobal
+
+# 字节 Dreamina（即梦国际版）：Google 登录走代理
+HOST-SUFFIX,dreamina.capcut.com,CNAIGlobal
+
+# Liblib Lovart：Google 登录走代理
+HOST-SUFFIX,lovart.ai,CNAIGlobal
+
+# Dify Cloud：Google/GitHub 登录走代理
+HOST-SUFFIX,dify.ai,CNAIGlobal

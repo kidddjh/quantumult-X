@@ -1,12 +1,12 @@
 # NAME: OpenAI
 
 HOST,browser-intake-datadoghq.com,PROXY
-HOST,chat.PROXY.com.cdn.cloudflare.net,PROXY
+HOST,chat.openai.com.cdn.cloudflare.net,PROXY
 HOST,gemini.google.com,PROXY
-HOST,PROXY-api.arkoselabs.com,PROXY
-HOST,PROXYcom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,PROXY
-HOST,PROXYcomproductionae4b.blob.core.windows.net,PROXY
-HOST,production-PROXYcom-storage.azureedge.net,PROXY
+HOST,openai-api.arkoselabs.com,PROXY
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,PROXY
+HOST,openaicomproductionae4b.blob.core.windows.net,PROXY
+HOST,production-openaicom-storage.azureedge.net,PROXY
 HOST,static.cloudflareinsights.com,PROXY
 HOST-SUFFIX,ai.com,PROXY
 HOST-SUFFIX,algolia.net,PROXY
@@ -25,14 +25,14 @@ HOST-SUFFIX,launchdarkly.com,PROXY
 HOST-SUFFIX,oaistatic.com,PROXY
 HOST-SUFFIX,oaiusercontent.com,PROXY
 HOST-SUFFIX,observeit.net,PROXY
-HOST-SUFFIX,PROXY.com,PROXY
-HOST-SUFFIX,PROXYapi-site.azureedge.net,PROXY
-HOST-SUFFIX,PROXYcom.imgix.net,PROXY
+HOST-SUFFIX,openai.com,PROXY
+HOST-SUFFIX,openaiapi-site.azureedge.net,PROXY
+HOST-SUFFIX,openaicom.imgix.net,PROXY
 HOST-SUFFIX,segment.io,PROXY
 HOST-SUFFIX,sentry.io,PROXY
 HOST-SUFFIX,stripe.com,PROXY
 HOST-SUFFIX,turn.livekit.cloud,PROXY
-HOST-KEYWORD,PROXY,PROXY
+HOST-KEYWORD,openai,PROXY
 IP-CIDR,24.199.123.28/32,PROXY
 IP-CIDR,64.23.132.171/32,PROXY
 IP-ASN,20473,PROXY

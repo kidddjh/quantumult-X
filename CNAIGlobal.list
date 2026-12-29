@@ -1,6 +1,6 @@
 # 中国 AI 厂商 token 服务分流规则（Quantumult X 原生格式）
-# 核对日期：2026-12-15。域名均溯源各厂商官方文档；未核实域名不收录，见配套报告的未核实清单。
-# 共 54 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
+# 核对日期：2026-12-29。域名均溯源各厂商官方文档；未核实域名不收录，见配套报告的未核实清单。
+# 共 62 条规则，全部为需要走代理的国际站域名（API 平台与出海 AI 产品）；国内直连域名不收录。
 #
 # 使用方法：
 # 1. 把本文件放到可访问的 URL（或本地文件引用），在 QX 配置 [filter_remote] 段引用，例如：
@@ -36,17 +36,23 @@ HOST-SUFFIX,modelstudio.console.alibabacloud.com,CNAIGlobal
 
 # ===== 字节火山方舟 / BytePlus：国际走代理 =====
 HOST-SUFFIX,ark.ap-southeast.bytepluses.com,CNAIGlobal
+HOST-SUFFIX,ark.eu-west.bytepluses.com,CNAIGlobal
 HOST-SUFFIX,ai.byteplus.com,CNAIGlobal
 HOST-SUFFIX,console.byteplus.com,CNAIGlobal
 
 # ===== 腾讯 TokenHub：新加坡站走代理（人民币账户）=====
 HOST-SUFFIX,tokenhub-intl.tencentmaas.com,CNAIGlobal
 
+# ===== 百度千帆 Qianfan：国际站 API 与文档/控制台走代理 =====
+HOST-SUFFIX,api.baiduqianfan.ai,CNAIGlobal
+HOST-SUFFIX,intl.cloud.baidu.com,CNAIGlobal
+
 # ===== 讯飞星火/星辰 MaaS：全球站走代理 =====
 HOST-SUFFIX,global.xfyun.cn,CNAIGlobal
 
-# ===== 商汤 SenseNova：国际控制台走代理（国际 API 域名未核实，未收录）=====
+# ===== 商汤 SenseNova：国际控制台与国际 API 走代理 =====
 HOST-SUFFIX,platform.sensenova.ai,CNAIGlobal
+HOST-SUFFIX,token.sensenova.ai,CNAIGlobal
 
 # ===== 硅基流动 SiliconFlow：国际 .com 走代理 =====
 HOST-SUFFIX,api.siliconflow.com,CNAIGlobal
@@ -125,3 +131,17 @@ HOST-SUFFIX,lovart.ai,CNAIGlobal
 
 # Dify Cloud：Google/GitHub 登录走代理
 HOST-SUFFIX,dify.ai,CNAIGlobal
+
+# ===== 2026-12-29 复核补齐：Google 登录的中国 AI 国际站 =====
+
+# 阿里 Wan（通义万相国际版）：Google 登录走代理
+HOST-SUFFIX,wan.video,CNAIGlobal
+
+# 昆仑万维 Skywork 旗下 Mureka（AI 音乐）：Google 登录走代理
+HOST-SUFFIX,mureka.ai,CNAIGlobal
+
+# VAST Tripo（AI 3D 生成）：国际站 Google 登录走代理（国内站 tripo3d.com 直连）
+HOST-SUFFIX,tripo3d.ai,CNAIGlobal
+
+# FastGPT Cloud 国际版：Google/GitHub 登录走代理（国内版 fastgpt.cn 直连）
+HOST-SUFFIX,fastgpt.io,CNAIGlobal

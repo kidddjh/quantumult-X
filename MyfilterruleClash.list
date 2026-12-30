@@ -1,272 +1,435 @@
-# NAME: MLGBNSFW
+# NAME: MLGBNSFW (Egern)
 # AUTHOR: GENTLEMAN
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
-# rules:
-DOMAIN-SUFFIX, feedly.com
-DOMAIN-SUFFIX, inoreader.com
-DOMAIN-SUFFIX, rsshub.app
-DOMAIN-SUFFIX, deviantart.com
-DOMAIN-SUFFIX, dmhy.anoneko.com
-DOMAIN-SUFFIX, vk.com 
-DOMAIN-SUFFIX, akiba-online.com
-DOMAIN-SUFFIX, jable.com
-DOMAIN-SUFFIX, pixhost.to
-DOMAIN-SUFFIX, jav.guru 
-DOMAIN-SUFFIX, 141ppv.com 
-DOMAIN-SUFFIX, 141jav.com
-DOMAIN-SUFFIX, 7mmtv.sx 
-DOMAIN-SUFFIX, 98avcdn.xyz 
-DOMAIN-SUFFIX, ffjav.com 
-DOMAIN-SUFFIX, chiro3000.net 
-DOMAIN-SUFFIX, erogaz.com 
-DOMAIN-SUFFIX, playno1.com 
-DOMAIN-SUFFIX, javsw.com 
-DOMAIN-SUFFIX, adult-thanks-happy.com 
-DOMAIN-SUFFIX, fanzadmm.com 
-DOMAIN-SUFFIX, sexinsex.net 
-DOMAIN-SUFFIX, af-8.jp 
-DOMAIN-SUFFIX, cnpics.org 
-DOMAIN-SUFFIX, imagetwist.com 
-DOMAIN-SUFFIX, 3xplanet.com 
-DOMAIN-SUFFIX, sokmil.com 
-DOMAIN-SUFFIX, sexinsex.net 
-DOMAIN-SUFFIX, xchina.co 
-DOMAIN-SUFFIX, vepokers.com 
-DOMAIN-SUFFIX, otona-free-movie.com 
-DOMAIN-SUFFIX, donted-v.com 
-DOMAIN-SUFFIX, dmmfan.com 
-DOMAIN-SUFFIX, javbee.org 
-DOMAIN-SUFFIX, shiroutowiki.work 
-DOMAIN-SUFFIX, pornrips.to 
-DOMAIN-SUFFIX, fandane.com 
-DOMAIN-SUFFIX, maddawgjav.net 
-DOMAIN-SUFFIX, nodejav.com 
-DOMAIN-SUFFIX, xxxclub.to 
-DOMAIN-SUFFIX, porn78.info 
-DOMAIN-SUFFIX, u9img.lol 
-DOMAIN-SUFFIX, wp.com 
-DOMAIN-SUFFIX, av01hub.com 
-DOMAIN-SUFFIX, javfree.me 
-DOMAIN-SUFFIX, panchirach.com 
-DOMAIN-SUFFIX, adultgod7.com 
-DOMAIN-SUFFIX, debut-info.com 
-DOMAIN-SUFFIX, nicovideos.com 
-DOMAIN-SUFFIX, joarunz.com 
-DOMAIN-SUFFIX, world-of-dawkins.com 
-DOMAIN-SUFFIX, pan-pan.co 
-DOMAIN-SUFFIX, rookie-av.jp 
-DOMAIN-SUFFIX, jav-fetish.com 
-DOMAIN-SUFFIX, jsdelivr.net 
-DOMAIN-SUFFIX, fuuav.com 
-DOMAIN-SUFFIX, jav-debut-review.com 
-DOMAIN-SUFFIX, cnpics.org 
-DOMAIN-SUFFIX, lustrouslips.jp 
-DOMAIN-SUFFIX, trashed.jp
-DOMAIN-SUFFIX, gifruimg1.com
-DOMAIN-SUFFIX, onani-daisuki.com
-DOMAIN-SUFFIX, xn--mbkg412y3yg.com
-DOMAIN-SUFFIX, supchira.com
-DOMAIN-SUFFIX, dmm-fc2.com
-DOMAIN-SUFFIX, pcolle.com
-DOMAIN-SUFFIX, echichi.jp
-DOMAIN-SUFFIX, javpage.cc
-DOMAIN-SUFFIX, imgbox.com
-DOMAIN-SUFFIX, cjrcjr.com
-DOMAIN-SUFFIX, clickme.net
-DOMAIN-SUFFIX, sirolog2.com
-DOMAIN-SUFFIX, fjmaniaclub.com
-DOMAIN-SUFFIX, beppin-girl.com
-DOMAIN-SUFFIX, universalero.com
-DOMAIN-SUFFIX, avinfolie.net
-DOMAIN-SUFFIX, pchiradreamer.info
-DOMAIN-SUFFIX, egbbsjp.com
-DOMAIN-SUFFIX, avgdjp.com
-DOMAIN-SUFFIX, eropasture.com
-DOMAIN-SUFFIX, blogimg.jp
-DOMAIN-SUFFIX, ero-koen.com
-DOMAIN-SUFFIX, fightingirl.com
-DOMAIN-SUFFIX, pansuto.me
-DOMAIN-SUFFIX, ytimg.com
-DOMAIN-SUFFIX, bakufu.jp
-DOMAIN-SUFFIX, erogazoufactory.com
-DOMAIN-SUFFIX, okonomiblog.com
-DOMAIN-SUFFIX, gazounabi.com
-DOMAIN-SUFFIX, okkisokuho.com
-DOMAIN-SUFFIX, hiraganagroup.com
-DOMAIN-SUFFIX, taitsu-ero.com
-DOMAIN-SUFFIX, fetipremium.com
-DOMAIN-SUFFIX, kiwamefoot.com
-DOMAIN-SUFFIX, pornhub.com
-DOMAIN-SUFFIX, dlsite.com
-DOMAIN-SUFFIX, doujingameblog.com
-DOMAIN-SUFFIX, nukimeijin.com
-DOMAIN-SUFFIX, phncdn.com
-DOMAIN-SUFFIX, fetishwam.com
-DOMAIN-SUFFIX, eroterest.net
-DOMAIN-SUFFIX, erokin.com
-DOMAIN-SUFFIX, cfbx.jp
-DOMAIN-SUFFIX, erogazou-onaneta.com
-DOMAIN-SUFFIX, 12356782.xyz
-DOMAIN-SUFFIX, panchira109.com
-DOMAIN-SUFFIX, pashalism.com
-DOMAIN-SUFFIX, 1000giribest.com
-DOMAIN-SUFFIX, avmoview.com
-DOMAIN-SUFFIX, sumomo-ch.com
-DOMAIN-SUFFIX, erosite1012.com
-DOMAIN-SUFFIX, timpodaisuki.com
-DOMAIN-SUFFIX, yoruaso.com
-DOMAIN-SUFFIX, ldblog.jp
-DOMAIN-SUFFIX, foxy-mk.net
-DOMAIN-SUFFIX, sshare666.com
-DOMAIN-SUFFIX, naughtyblog
-DOMAIN-SUFFIX, adult-hospital.com
-DOMAIN-SUFFIX, erogazou-choice.com
-DOMAIN-SUFFIX, palazzu-domu.com
-DOMAIN-SUFFIX, manga119.com
-DOMAIN-SUFFIX, syasinsyuu117.com
-DOMAIN-SUFFIX, asia-fuzoku.com
-DOMAIN-SUFFIX, tube.com
-DOMAIN-SUFFIX, futoka.jp
-DOMAIN-SUFFIX, i-videos.jp
-DOMAIN-SUFFIX, shirouto-power.net
-DOMAIN-SUFFIX, joarunz.com
-DOMAIN-SUFFIX, tawawa-news.com
-DOMAIN-SUFFIX, hentai-av-mangaxx.com
-DOMAIN-SUFFIX, nikkanerog.com
-DOMAIN-SUFFIX, erontia.com
-DOMAIN-SUFFIX, animemovie.net
-DOMAIN-SUFFIX, toshimi.top
-DOMAIN-SUFFIX, dugajav.net
-DOMAIN-SUFFIX, dmm.com
-DOMAIN-SUFFIX, dmm.co.jp
-DOMAIN-SUFFIX, duga.jp
-DOMAIN-SUFFIX, fc2.com 
-DOMAIN-SUFFIX, mgstage.com
-DOMAIN-SUFFIX, blog.2nt.com
-DOMAIN-SUFFIX, shirouto-name.com
-DOMAIN-SUFFIX, ero-kkuma.com
-DOMAIN-SUFFIX, hinven.com
-DOMAIN-SUFFIX, adult-douga-review.jp
-DOMAIN-SUFFIX, visualqueens.com
-DOMAIN-SUFFIX, adaruto-douga.net
-DOMAIN-SUFFIX, garukore.info
-DOMAIN-SUFFIX, eromatsuri.com
-DOMAIN-SUFFIX, mamhost.com
-DOMAIN-SUFFIX, twimg.com
-DOMAIN-SUFFIX, galgirltoh.com
-DOMAIN-SUFFIX, momojirinouen.com
-DOMAIN-SUFFIX, tarelisuto.net
-DOMAIN-SUFFIX, azutekudoga16.com
-DOMAIN-SUFFIX, ebisu-fridaynight.com
-DOMAIN-SUFFIX, fjmaniaclub.com
-DOMAIN-SUFFIX, foot-fetishism.tokyo
-DOMAIN-SUFFIX, erotube.tokyo
-DOMAIN-SUFFIX, erect-banana.com
-DOMAIN-SUFFIX, onamoyu.com
-DOMAIN-SUFFIX, xcity.jp
-DOMAIN-SUFFIX, getchu.com
-DOMAIN-SUFFIX, naka-yan.com
-DOMAIN-SUFFIX, masaguri.com
-DOMAIN-SUFFIX, shoujiki-review.com
-DOMAIN-SUFFIX, hentai-av-mangaxx.com
-DOMAIN-SUFFIX, masaguri.com
-DOMAIN-SUFFIX, choifechi.com
-DOMAIN-SUFFIX, vod365.net
-DOMAIN-SUFFIX, exad.jp
-DOMAIN-SUFFIX, manjiru.jp
-DOMAIN-SUFFIX, javdb.com
-DOMAIN-SUFFIX, naka-yan.com
-DOMAIN-SUFFIX, adultsommelier.xyz
-DOMAIN-SUFFIX, portalboavisao.com
-DOMAIN-SUFFIX, imgbox.com
-DOMAIN-SUFFIX, takejav.net
-DOMAIN-SUFFIX, chambredessecrets.com
-DOMAIN-SUFFIX, ny84.com
-DOMAIN-SUFFIX, office-kitano.co.jp
-DOMAIN-SUFFIX, debut.bedubz.com
-DOMAIN-SUFFIX, slendergirlcollection.net
-DOMAIN-SUFFIX, shiroutodougasenmon.com
-DOMAIN-SUFFIX, omosiroiyume.com
-DOMAIN-SUFFIX, 2chav.com
-DOMAIN-SUFFIX, chira-navi.com
-DOMAIN-SUFFIX, itibanduma.com
-DOMAIN-SUFFIX, ero-pedia.jp
-DOMAIN-SUFFIX, mgs202406.vip
-DOMAIN-SUFFIX, adult-island.com
-DOMAIN-SUFFIX, mgsdaigou8.me
-DOMAIN-SUFFIX, mehyou-sp.com
-DOMAIN-SUFFIX, tsuyoshii.com
-DOMAIN-SUFFIX, avmarathon.com
-DOMAIN-SUFFIX, xn--av-pk4a0c7a0gy100a2r1c.jp
-DOMAIN-SUFFIX, av動画レビュー.jp
-DOMAIN-SUFFIX, imgxyqpdrs.xyz
-DOMAIN-SUFFIX, futeikoui.blog.jp
-DOMAIN-SUFFIX, hdouga.com
-DOMAIN-SUFFIX, onani-daisuki.com
-HOST-KEYWORD, linux.do
-HOST-KEYWORD, imgtraffic
-HOST-KEYWORD, imgxclub
-HOST-KEYWORD, pixhos
-HOST-KEYWORD, 14xpic
-HOST-KEYWORD, pilot007
-HOST-KEYWORD, xxxwebdlxxx
-HOST-KEYWORD, ee88
-DOMAIN-SUFFIX, hongxingyun10.vip
-HOST-KEYWORD, hongxingyun
-HOST-KEYWORD, dpdns
-HOST-KEYWORD, dmm
-HOST-KEYWORD, fc2
-HOST-KEYWORD, javbus
-HOST-KEYWORD, javdb
-HOST-KEYWORD, javsee
-HOST-KEYWORD, seejav
-HOST-KEYWORD, javtrailers
-HOST-KEYWORD, subtitlecat
-HOST-KEYWORD, dmmapi
-HOST-KEYWORD, fc2ppvdb
-HOST-KEYWORD, nyaa
-HOST-KEYWORD, u3c3
-HOST-KEYWORD, u9a9
-HOST-KEYWORD, btsow
-HOST-KEYWORD, missav
-HOST-KEYWORD, jable
-HOST-KEYWORD, javstore
-HOST-KEYWORD, javbest
-HOST-KEYWORD, 123av
-HOST-KEYWORD, supjav
-HOST-KEYWORD, avg
-HOST-KEYWORD, javrs
-HOST-KEYWORD, magnetpics
-HOST-KEYWORD, wikipedia
-DOMAIN-SUFFIX, chinese-pics.vip
-DOMAIN-SUFFIX, cn-av.com
-DOMAIN-SUFFIX, cnpics.org
-DOMAIN-SUFFIX, cosplay18.pics
-DOMAIN-SUFFIX, fikfok.net
-DOMAIN-SUFFIX, gofile.download
-DOMAIN-SUFFIX, hentaicovid.vip
-DOMAIN-SUFFIX, hentai4f.com
-DOMAIN-SUFFIX, javbee.co
-DOMAIN-SUFFIX, javtele.net
-DOMAIN-SUFFIX, kin8-jav.com
-DOMAIN-SUFFIX, kr-av.com
-DOMAIN-SUFFIX, blackwidof.org
-DOMAIN-SUFFIX, xcamcovid.com
-DOMAIN-SUFFIX, 555fap.com
-DOMAIN-SUFFIX, ai18.pics
-DOMAIN-SUFFIX, javball.com
-DOMAIN-SUFFIX, 3minx.com
-HOST-KEYWORD, nukinuki
-HOST-KEYWORD, khitcs
-HOST-KEYWORD, avkosatsu
-HOST-KEYWORD, x666
-HOST-KEYWORD, nukisaga
-DOMAIN-SUFFIX, debut-av.com
-DOMAIN-SUFFIX, 2chav.com
-DOMAIN-SUFFIX, debut-av.com
-DOMAIN-SUFFIX, mgs.裏.jp
-HOST-KEYWORD, 16k
-HOST-KEYWORD, hegre.com
-DOMAIN-SUFFIX, tokyolib.com
-DOMAIN-SUFFIX, bijin.jetboy.jp
-HOST-KEYWORD, buds-retime.work
+# Synced with MyfilterruleQX.list; Egern rule_set YAML format.
+# Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
+# TOTAL: 425 (domain_keyword_set 19 + domain_suffix_set 406, deduped)
+
+domain_keyword_set:
+  - blog.jp
+  - btnull
+  - dmm
+  - fanza
+  - faleno
+  - fc2
+  - jav
+  - livedoor
+  - mgstage
+  - nyaa
+  - sis001
+  - u9a9
+  - ero
+  - avfan
+  - tube
+  - pornhub
+  - shirouto
+  - panchira
+  - javdb
+
+domain_suffix_set:
+  - 5pornotorrent.net
+  - love-torrent.net
+  - torrent-pirat.com
+  - torlock.com
+  - tubetorrent.net
+  - xtorrent.net
+  - 69.cuponei.org
+  - adultfyi.com
+  - ainews.liduos.com
+  - apibay.org
+  - bboy.app
+  - blog.cloudflare.com
+  - blog.joway.io
+  - blog.sehnsucht.top
+  - blog.zhouyiran.link
+  - canva.dev
+  - construction-physics.com
+  - danluu.com
+  - dreams.plus
+  - extto.org
+  - grist.org
+  - hottorrent.org
+  - isming.me
+  - javjunkies.org
+  - joc.com
+  - jw1.dev
+  - kerrynotes.com
+  - kickasstorrents.xyz
+  - lichuanyang.top
+  - limetorrents.fun
+  - loveporno.net
+  - pictorrent.org
+  - pornoshara.net
+  - pornospeed.net
+  - proandroiddev.com
+  - quantamagazine.org
+  - rintor.org
+  - rsshub.bestblogs.dev
+  - sextorrent.top
+  - ssshooter.com
+  - therarbg.com
+  - therarbg.to
+  - thenewstack.io
+  - thepiratebay.org
+  - torrentgalaxy.info
+  - torrentico.top
+  - trahtorrent.net
+  - wechat2rss.bestblogs.dev
+  - wechat2rss.xlab.app
+  - xxxclub.to
+  - xxxtorrent.net
+  - xxxtorrents.pro
+  - youngxhui.top
+  - javdb.com
+  - javdatabase.com
+  - 1000giribest.com
+  - 12356782.xyz
+  - 141ppv.com
+  - 2chav.com
+  - 30dai.com
+  - 3xplanet.com
+  - 7mmtv.sx
+  - 98avcdn.xyz
+  - adaruto-douga.net
+  - adult-douga-review.jp
+  - adult-god7.com
+  - adult-hospital.com
+  - adult-island.com
+  - adult-thanks-happy.com
+  - adultsommelier.xyz
+  - af-8.jp
+  - akiba-online.com
+  - all.lustyview.com
+  - animemovie.net
+  - asia-fuzoku.com
+  - beppin-girl.com
+  - bijin.jetboy.jp
+  - blogimg.jp
+  - breast-maiden.com
+  - cfbx.jp
+  - chambredessecrets.com
+  - chira-navi.com
+  - chiro3000.net
+  - choifechi.com
+  - cjrcjr.com
+  - clickme.net
+  - cnpics.org
+  - debut-info.com
+  - debut.bedubz.com
+  - deviantart.com
+  - dmhy.anoneko.com
+  - dlsite.com
+  - duga.jp
+  - dugajav.net
+  - echichi.jp
+  - egbbsjp.com
+  - erect-banana.com
+  - erontia.com
+  - exad.jp
+  - feedly.com
+  - fetipremium.com
+  - fetishwam.com
+  - ffjav.com
+  - fightingirl.com
+  - foxy-mk.net
+  - foot-fetishism.tokyo
+  - fuuav.com
+  - futeikoui.blog.jp
+  - futoka.jp
+  - galgirltoh.com
+  - ganmodoki.net
+  - garukore.info
+  - gazounabi.com
+  - getchu.com
+  - gifruimg1.com
+  - hdouga.com
+  - hegre.com
+  - hentai-av-mangaxx.com
+  - hinven.com
+  - hiraganagroup.com
+  - hirutsu.com
+  - imagetwist.com
+  - imgbox.com
+  - imgxyqpdrs.xyz
+  - inoreader.com
+  - i-videos.jp
+  - itibanduma.com
+  - jable.com
+  - jdbstatic.com
+  - joarunz.com
+  - juimg.top
+  - jukujofan.com
+  - kanjukujoshi.com
+  - kiwamefoot.com
+  - ldblog.jp
+  - lustrouslips.jp
+  - maddawgjav.net
+  - mamhost.com
+  - mania-image.net
+  - manjiru.jp
+  - masaguri.com
+  - masakunn.com
+  - manga119.com
+  - mehyou-sp.com
+  - missfanza.com
+  - momojirinouen.com
+  - naughtyblog
+  - naka-yan.com
+  - namachacha.com
+  - nicovideos.com
+  - ntrlab.jp
+  - nukimeijin.com
+  - office-kitano.co.jp
+  - okkisokuho.com
+  - okonomiblog.com
+  - omosiroiyume.com
+  - onamoyu.com
+  - onani-daisuki.com
+  - otona-free-movie.com
+  - p.sda1.dev
+  - palazzu-domu.com
+  - pan-pan.co
+  - pansuto.me
+  - pashalism.com
+  - pcolle.com
+  - pchiradreamer.info
+  - phncdn.com
+  - pic.ylimg.com
+  - pixhost.to
+  - playno1.com
+  - porn78.info
+  - pornrips.to
+  - portalboavisao.com
+  - rsshub.app
+  - rookie-av.jp
+  - sadist-avreview.com
+  - sexinsex.net
+  - shakinghip.com
+  - shoujiki-review.com
+  - sirolog2.com
+  - slendergirlcollection.net
+  - sokmil.com
+  - sshare666.com
+  - sumomo-ch.com
+  - supchira.com
+  - syasinsyuu117.com
+  - takejav.net
+  - taitsu-ero.com
+  - tarelisuto.net
+  - tawawa-news.com
+  - timpodaisuki.com
+  - toshimi.top
+  - trashed.jp
+  - tsuyoshii.com
+  - tu.ymawv.la
+  - twimg.com
+  - u9img.lol
+  - ukemi-no-kiwami.work
+  - universalero.com
+  - vep-pokers.com
+  - video-jav.net
+  - visualqueens.com
+  - vod365.net
+  - world-of-dawkins.com
+  - wp.com
+  - xcity.jp
+  - xchina.co
+  - xn--av-pk4a0c7a0gy100a2r1c.jp
+  - xn--mbkg412y3yg.com
+  - yoruaso.com
+  - ytimg.com
+  - zenkoku-ryoma.net
+  - javbus.com
+  - javbus.org
+  - javbus.net
+  - javbus.cloud
+  - busjav.com
+  - busjav.org
+  - busjav.net
+  - busjav.cloud
+  - busfan.com
+  - busfan.org
+  - busfan.net
+  - busfan.cloud
+  - fanbus.com
+  - fanbus.org
+  - fanbus.net
+  - fanbus.cloud
+  - buscdn.com
+  - buscdn.org
+  - buscdn.net
+  - buscdn.cloud
+  - cdnbus.com
+  - cdnbus.org
+  - cdnbus.net
+  - cdnbus.cloud
+  - dmmsee.com
+  - dmmsee.org
+  - dmmsee.net
+  - dmmsee.cloud
+  - seedmm.com
+  - seedmm.org
+  - seedmm.net
+  - seedmm.cloud
+  - busdmm.com
+  - busdmm.org
+  - busdmm.net
+  - busdmm.cloud
+  - dmmbus.com
+  - dmmbus.org
+  - dmmbus.net
+  - dmmbus.cloud
+  - javsee.com
+  - javsee.org
+  - javsee.net
+  - javsee.cloud
+  - seejav.com
+  - seejav.org
+  - seejav.net
+  - seejav.cloud
+  - javbus22.com
+  - javcdn.cc
+  - javsee.icu
+  - javsee.one
+  - seejav.co
+  - projectjav.com
+  - projectjav.net
+  - projectjav.org
+  - missav.ws
+  - missav.live
+  - missav.ai
+  - missav.com
+  - missav.fans
+  - missav.media
+  - missav.dk
+  - missav.cz
+  - missav.li
+  - missav.uno
+  - missav123.com
+  - missav789.com
+  - missav01.com
+  - missav.vip
+  - thisav.com
+  - 123av.com
+  - jable.tv
+  - sadie-shop.site
+  - 9to5mac.com
+  - aavindex.com
+  - adultfilmdatabase.com
+  - avdr.fun
+  - avgood.com
+  - avn.com
+  - avno1tw.com
+  - babes.com
+  - babesandgirls.com
+  - babesource.com
+  - cdncontent.top
+  - cdnhdx.com
+  - coedcherry.com
+  - cuponei.org
+  - data18.com
+  - ddownload.com
+  - deeper.com
+  - domahi.com
+  - dooood.com
+  - dorcelvision.com
+  - dt18.com
+  - fastpic.org
+  - fastpic.ru
+  - fileboom.me
+  - filefox.cc
+  - filejoker.net
+  - filesor.com
+  - film-adult.net
+  - film-adult.video
+  - forumosexe.top
+  - fotokiz.com
+  - gcaptain.com
+  - gofile.io
+  - guradoruinochi.com
+  - hardcorepornstar.com
+  - hellenicshippingnews.com
+  - hentai4f.com
+  - hgcloud.to
+  - holedk.com
+  - hornysimp.com
+  - hotlink.cc
+  - image-sky.com
+  - imdb.com
+  - imgbase.org
+  - imgtraffic.com
+  - imgxclub.com
+  - imx.to
+  - itorrents.net
+  - itorrents.org
+  - k2s.cc
+  - katcr.to
+  - katfile.com
+  - knaben.org
+  - kr-av.com
+  - krasporn.com
+  - krasporno.com
+  - kraspornos.pics
+  - kraspornoz.run
+  - logisticsmanager.com
+  - madonna-av.com
+  - movie4days.com
+  - myporn.club
+  - namethatpornad.com
+  - naughtyblog.org
+  - naughtyblog.st
+  - nitroflare.com
+  - nookies.com
+  - old-young.net
+  - pantswalker.net
+  - parcelandpostaltechnologyinternational.com
+  - picstate.com
+  - pictoa.com
+  - pilot007.org
+  - pixeldrain.com
+  - pixhost.cc
+  - plab.site
+  - porn-star.com
+  - pornbb.org
+  - porncrush.com
+  - pornomagnet.top
+  - pornotrack.net
+  - pornxlab.com
+  - project1content.com
+  - ptorrents.com
+  - pvmchicago.net
+  - rapidgator.net
+  - rar.pics
+  - reddit.com
+  - rintor.net
+  - sex-empere.org
+  - shotcan.com
+  - speedporn.net
+  - splash247.com
+  - stratechery.com
+  - streamtape.com
+  - suki-ocean.net
+  - sweet-pornstars.com
+  - t0r.store
+  - theloadstar.com
+  - theporndb.net
+  - tizam.cc
+  - tizam.icu
+  - tizam.ru
+  - tokyolib.com
+  - torcache.net
+  - tpb.party
+  - trafficimage.club
+  - turbobit.net
+  - ul.to
+  - uploaded.net
+  - uploadgig.com
+  - vidoza.net
+  - voe.sx
+  - wcareviews.com
+  - xbiz.com
+  - xxpics.org
+  - xxxrip.net
+  - xxxwebdlxxx.org
+  - yesgirlz.com
+  - ynot.com

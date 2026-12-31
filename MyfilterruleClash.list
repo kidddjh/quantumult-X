@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 425 (domain_keyword_set 19 + domain_suffix_set 406, deduped)
+# TOTAL: 488 (domain_keyword_set 19 + domain_suffix_set 469, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -27,409 +27,472 @@ domain_keyword_set:
   - javdb
 
 domain_suffix_set:
-  - 5pornotorrent.net
-  - love-torrent.net
-  - torrent-pirat.com
-  - torlock.com
-  - tubetorrent.net
-  - xtorrent.net
-  - 69.cuponei.org
-  - adultfyi.com
-  - ainews.liduos.com
-  - apibay.org
-  - bboy.app
-  - blog.cloudflare.com
-  - blog.joway.io
-  - blog.sehnsucht.top
-  - blog.zhouyiran.link
-  - canva.dev
-  - construction-physics.com
-  - danluu.com
-  - dreams.plus
-  - extto.org
-  - grist.org
-  - hottorrent.org
-  - isming.me
-  - javjunkies.org
-  - joc.com
-  - jw1.dev
-  - kerrynotes.com
-  - kickasstorrents.xyz
-  - lichuanyang.top
-  - limetorrents.fun
-  - loveporno.net
-  - pictorrent.org
-  - pornoshara.net
-  - pornospeed.net
-  - proandroiddev.com
-  - quantamagazine.org
-  - rintor.org
-  - rsshub.bestblogs.dev
-  - sextorrent.top
-  - ssshooter.com
-  - therarbg.com
-  - therarbg.to
-  - thenewstack.io
-  - thepiratebay.org
-  - torrentgalaxy.info
-  - torrentico.top
-  - trahtorrent.net
-  - wechat2rss.bestblogs.dev
-  - wechat2rss.xlab.app
-  - xxxclub.to
-  - xxxtorrent.net
-  - xxxtorrents.pro
-  - youngxhui.top
-  - javdb.com
-  - javdatabase.com
   - 1000giribest.com
   - 12356782.xyz
+  - 123av.com
   - 141ppv.com
   - 2chav.com
   - 30dai.com
   - 3xplanet.com
+  - 4chan.org
+  - 5pornotorrent.net
+  - 69.cuponei.org
   - 7mmtv.sx
   - 98avcdn.xyz
+  - 9to5mac.com
+  - aavindex.com
   - adaruto-douga.net
   - adult-douga-review.jp
   - adult-god7.com
   - adult-hospital.com
   - adult-island.com
   - adult-thanks-happy.com
+  - adultempire.com
+  - adultfilmdatabase.com
+  - adultfyi.com
   - adultsommelier.xyz
+  - aebn.net
   - af-8.jp
+  - ainews.liduos.com
   - akiba-online.com
   - all.lustyview.com
   - animemovie.net
+  - apibay.org
+  - archive.org
+  - archiveofourown.org
   - asia-fuzoku.com
-  - beppin-girl.com
-  - bijin.jetboy.jp
-  - blogimg.jp
-  - breast-maiden.com
-  - cfbx.jp
-  - chambredessecrets.com
-  - chira-navi.com
-  - chiro3000.net
-  - choifechi.com
-  - cjrcjr.com
-  - clickme.net
-  - cnpics.org
-  - debut-info.com
-  - debut.bedubz.com
-  - deviantart.com
-  - dmhy.anoneko.com
-  - dlsite.com
-  - duga.jp
-  - dugajav.net
-  - echichi.jp
-  - egbbsjp.com
-  - erect-banana.com
-  - erontia.com
-  - exad.jp
-  - feedly.com
-  - fetipremium.com
-  - fetishwam.com
-  - ffjav.com
-  - fightingirl.com
-  - foxy-mk.net
-  - foot-fetishism.tokyo
-  - fuuav.com
-  - futeikoui.blog.jp
-  - futoka.jp
-  - galgirltoh.com
-  - ganmodoki.net
-  - garukore.info
-  - gazounabi.com
-  - getchu.com
-  - gifruimg1.com
-  - hdouga.com
-  - hegre.com
-  - hentai-av-mangaxx.com
-  - hinven.com
-  - hiraganagroup.com
-  - hirutsu.com
-  - imagetwist.com
-  - imgbox.com
-  - imgxyqpdrs.xyz
-  - inoreader.com
-  - i-videos.jp
-  - itibanduma.com
-  - jable.com
-  - jdbstatic.com
-  - joarunz.com
-  - juimg.top
-  - jukujofan.com
-  - kanjukujoshi.com
-  - kiwamefoot.com
-  - ldblog.jp
-  - lustrouslips.jp
-  - maddawgjav.net
-  - mamhost.com
-  - mania-image.net
-  - manjiru.jp
-  - masaguri.com
-  - masakunn.com
-  - manga119.com
-  - mehyou-sp.com
-  - missfanza.com
-  - momojirinouen.com
-  - naughtyblog
-  - naka-yan.com
-  - namachacha.com
-  - nicovideos.com
-  - ntrlab.jp
-  - nukimeijin.com
-  - office-kitano.co.jp
-  - okkisokuho.com
-  - okonomiblog.com
-  - omosiroiyume.com
-  - onamoyu.com
-  - onani-daisuki.com
-  - otona-free-movie.com
-  - p.sda1.dev
-  - palazzu-domu.com
-  - pan-pan.co
-  - pansuto.me
-  - pashalism.com
-  - pcolle.com
-  - pchiradreamer.info
-  - phncdn.com
-  - pic.ylimg.com
-  - pixhost.to
-  - playno1.com
-  - porn78.info
-  - pornrips.to
-  - portalboavisao.com
-  - rsshub.app
-  - rookie-av.jp
-  - sadist-avreview.com
-  - sexinsex.net
-  - shakinghip.com
-  - shoujiki-review.com
-  - sirolog2.com
-  - slendergirlcollection.net
-  - sokmil.com
-  - sshare666.com
-  - sumomo-ch.com
-  - supchira.com
-  - syasinsyuu117.com
-  - takejav.net
-  - taitsu-ero.com
-  - tarelisuto.net
-  - tawawa-news.com
-  - timpodaisuki.com
-  - toshimi.top
-  - trashed.jp
-  - tsuyoshii.com
-  - tu.ymawv.la
-  - twimg.com
-  - u9img.lol
-  - ukemi-no-kiwami.work
-  - universalero.com
-  - vep-pokers.com
-  - video-jav.net
-  - visualqueens.com
-  - vod365.net
-  - world-of-dawkins.com
-  - wp.com
-  - xcity.jp
-  - xchina.co
-  - xn--av-pk4a0c7a0gy100a2r1c.jp
-  - xn--mbkg412y3yg.com
-  - yoruaso.com
-  - ytimg.com
-  - zenkoku-ryoma.net
-  - javbus.com
-  - javbus.org
-  - javbus.net
-  - javbus.cloud
-  - busjav.com
-  - busjav.org
-  - busjav.net
-  - busjav.cloud
-  - busfan.com
-  - busfan.org
-  - busfan.net
-  - busfan.cloud
-  - fanbus.com
-  - fanbus.org
-  - fanbus.net
-  - fanbus.cloud
-  - buscdn.com
-  - buscdn.org
-  - buscdn.net
-  - buscdn.cloud
-  - cdnbus.com
-  - cdnbus.org
-  - cdnbus.net
-  - cdnbus.cloud
-  - dmmsee.com
-  - dmmsee.org
-  - dmmsee.net
-  - dmmsee.cloud
-  - seedmm.com
-  - seedmm.org
-  - seedmm.net
-  - seedmm.cloud
-  - busdmm.com
-  - busdmm.org
-  - busdmm.net
-  - busdmm.cloud
-  - dmmbus.com
-  - dmmbus.org
-  - dmmbus.net
-  - dmmbus.cloud
-  - javsee.com
-  - javsee.org
-  - javsee.net
-  - javsee.cloud
-  - seejav.com
-  - seejav.org
-  - seejav.net
-  - seejav.cloud
-  - javbus22.com
-  - javcdn.cc
-  - javsee.icu
-  - javsee.one
-  - seejav.co
-  - projectjav.com
-  - projectjav.net
-  - projectjav.org
-  - missav.ws
-  - missav.live
-  - missav.ai
-  - missav.com
-  - missav.fans
-  - missav.media
-  - missav.dk
-  - missav.cz
-  - missav.li
-  - missav.uno
-  - missav123.com
-  - missav789.com
-  - missav01.com
-  - missav.vip
-  - thisav.com
-  - 123av.com
-  - jable.tv
-  - sadie-shop.site
-  - 9to5mac.com
-  - aavindex.com
-  - adultfilmdatabase.com
+  - asstr.org
   - avdr.fun
   - avgood.com
   - avn.com
   - avno1tw.com
+  - babepedia.com
   - babes.com
   - babesandgirls.com
   - babesource.com
+  - bboy.app
+  - beppin-girl.com
+  - bijin.jetboy.jp
+  - blog.cloudflare.com
+  - blog.joway.io
+  - blog.sehnsucht.top
+  - blog.zhouyiran.link
+  - blogimg.jp
+  - bongacams.com
+  - breast-maiden.com
+  - buscdn.cloud
+  - buscdn.com
+  - buscdn.net
+  - buscdn.org
+  - busdmm.cloud
+  - busdmm.com
+  - busdmm.net
+  - busdmm.org
+  - busfan.cloud
+  - busfan.com
+  - busfan.net
+  - busfan.org
+  - busjav.cloud
+  - busjav.com
+  - busjav.net
+  - busjav.org
+  - canva.dev
+  - cdnbus.cloud
+  - cdnbus.com
+  - cdnbus.net
+  - cdnbus.org
   - cdncontent.top
   - cdnhdx.com
+  - cfbx.jp
+  - chambredessecrets.com
+  - chaturbate.com
+  - chira-navi.com
+  - chiro3000.net
+  - choifechi.com
+  - chyoa.com
+  - cjrcjr.com
+  - ck101.com
+  - clickme.net
+  - clips4sale.com
+  - cnpics.org
   - coedcherry.com
+  - construction-physics.com
   - cuponei.org
+  - danluu.com
   - data18.com
   - ddownload.com
+  - debut-info.com
+  - debut.bedubz.com
   - deeper.com
+  - deviantart.com
+  - dlsite.com
+  - dmhy.anoneko.com
+  - dmmbus.cloud
+  - dmmbus.com
+  - dmmbus.net
+  - dmmbus.org
+  - dmmsee.cloud
+  - dmmsee.com
+  - dmmsee.net
+  - dmmsee.org
   - domahi.com
   - dooood.com
   - dorcelvision.com
+  - dreams.plus
   - dt18.com
+  - duga.jp
+  - dugajav.net
+  - e-hentai.org
+  - echichi.jp
+  - egbbsjp.com
+  - empornium.sx
+  - eporner.com
+  - erect-banana.com
+  - erontia.com
+  - errotica-archives.com
+  - exad.jp
+  - extto.org
+  - eyny.com
+  - f95zone.to
+  - fanbus.cloud
+  - fanbus.com
+  - fanbus.net
+  - fanbus.org
+  - fansly.com
   - fastpic.org
   - fastpic.ru
+  - feedly.com
+  - femjoy.com
+  - fetipremium.com
+  - fetishwam.com
+  - fetlife.com
+  - ffjav.com
+  - fictionmania.tv
+  - fightingirl.com
   - fileboom.me
   - filefox.cc
   - filejoker.net
   - filesor.com
   - film-adult.net
   - film-adult.video
+  - foot-fetishism.tokyo
   - forumosexe.top
   - fotokiz.com
+  - foxy-mk.net
+  - freeones.com
+  - futeikoui.blog.jp
+  - futoka.jp
+  - fuuav.com
+  - galgirltoh.com
+  - ganmodoki.net
+  - garukore.info
+  - gazounabi.com
   - gcaptain.com
+  - gelbooru.com
+  - getchu.com
+  - gifruimg1.com
   - gofile.io
+  - grist.org
   - guradoruinochi.com
+  - gutenberg.org
+  - hanime.tv
   - hardcorepornstar.com
+  - hdouga.com
+  - hegre.com
   - hellenicshippingnews.com
+  - hentai-av-mangaxx.com
   - hentai4f.com
   - hgcloud.to
+  - hinven.com
+  - hiraganagroup.com
+  - hirutsu.com
+  - hitomi.la
   - holedk.com
   - hornysimp.com
   - hotlink.cc
+  - hotmovies.com
+  - hottorrent.org
+  - i-videos.jp
   - image-sky.com
+  - imagefap.com
+  - imagetwist.com
   - imdb.com
   - imgbase.org
+  - imgbox.com
   - imgtraffic.com
   - imgxclub.com
+  - imgxyqpdrs.xyz
   - imx.to
+  - inoreader.com
+  - intporn.org
+  - isming.me
+  - itch.io
+  - itibanduma.com
   - itorrents.net
   - itorrents.org
+  - iwantclips.com
+  - jable.com
+  - jable.tv
+  - javbus.cloud
+  - javbus.com
+  - javbus.net
+  - javbus.org
+  - javbus22.com
+  - javcdn.cc
+  - javdatabase.com
+  - javdb.com
+  - javjunkies.org
+  - javsee.cloud
+  - javsee.com
+  - javsee.icu
+  - javsee.net
+  - javsee.one
+  - javsee.org
+  - jdbstatic.com
+  - jkforum.net
+  - joarunz.com
+  - joc.com
+  - juimg.top
+  - jukujofan.com
+  - jw1.dev
   - k2s.cc
+  - kanjukujoshi.com
   - katcr.to
   - katfile.com
+  - kerrynotes.com
+  - kickasstorrents.xyz
+  - kiwamefoot.com
   - knaben.org
   - kr-av.com
   - krasporn.com
   - krasporno.com
   - kraspornos.pics
   - kraspornoz.run
+  - ldblog.jp
+  - lezhinus.com
+  - lichuanyang.top
+  - limetorrents.fun
   - logisticsmanager.com
+  - love-torrent.net
+  - loveporno.net
+  - lustrouslips.jp
+  - maddawgjav.net
   - madonna-av.com
+  - mamhost.com
+  - manga119.com
+  - mania-image.net
+  - manjiru.jp
+  - manyvids.com
+  - masaguri.com
+  - masakunn.com
+  - mcstories.com
+  - mehyou-sp.com
+  - metart.com
+  - missav.ai
+  - missav.com
+  - missav.cz
+  - missav.dk
+  - missav.fans
+  - missav.li
+  - missav.live
+  - missav.media
+  - missav.uno
+  - missav.vip
+  - missav.ws
+  - missav01.com
+  - missav123.com
+  - missav789.com
+  - missfanza.com
+  - momojirinouen.com
+  - motherless.com
   - movie4days.com
+  - mplstudios.com
   - myporn.club
+  - naka-yan.com
+  - namachacha.com
   - namethatpornad.com
+  - naughtyblog
   - naughtyblog.org
   - naughtyblog.st
+  - nhentai.net
+  - nicovideos.com
+  - nifty.org
   - nitroflare.com
   - nookies.com
+  - ntrlab.jp
+  - nukimeijin.com
+  - nutaku.net
+  - office-kitano.co.jp
+  - okkisokuho.com
+  - okonomiblog.com
   - old-young.net
+  - omosiroiyume.com
+  - onamoyu.com
+  - onani-daisuki.com
+  - onlyfans.com
+  - otona-free-movie.com
+  - p.sda1.dev
+  - palazzu-domu.com
+  - pan-pan.co
+  - pansuto.me
   - pantswalker.net
   - parcelandpostaltechnologyinternational.com
+  - pashalism.com
+  - pchiradreamer.info
+  - pcolle.com
+  - phncdn.com
+  - phun.org
+  - pic.ylimg.com
   - picstate.com
   - pictoa.com
+  - pictorrent.org
   - pilot007.org
   - pixeldrain.com
   - pixhost.cc
+  - pixhost.to
+  - pixiv.net
   - plab.site
+  - planetsuzy.org
+  - playno1.com
   - porn-star.com
+  - porn78.info
   - pornbb.org
   - porncrush.com
+  - pornolab.net
   - pornomagnet.top
+  - pornoshara.net
+  - pornospeed.net
   - pornotrack.net
+  - pornrips.to
   - pornxlab.com
+  - portalboavisao.com
+  - proandroiddev.com
   - project1content.com
+  - projectjav.com
+  - projectjav.net
+  - projectjav.org
   - ptorrents.com
   - pvmchicago.net
+  - quantamagazine.org
   - rapidgator.net
   - rar.pics
   - reddit.com
   - rintor.net
+  - rintor.org
+  - rookie-av.jp
+  - rsshub.app
+  - rsshub.bestblogs.dev
+  - rule34.xxx
+  - sadie-shop.site
+  - sadist-avreview.com
+  - sankakucomplex.com
+  - seedmm.cloud
+  - seedmm.com
+  - seedmm.net
+  - seedmm.org
+  - seejav.cloud
+  - seejav.co
+  - seejav.com
+  - seejav.net
+  - seejav.org
   - sex-empere.org
+  - sexinsex.net
+  - sexstories.com
+  - sextorrent.top
+  - shakinghip.com
   - shotcan.com
+  - shoujiki-review.com
+  - sirolog2.com
+  - slendergirlcollection.net
+  - smashwords.com
+  - sokmil.com
+  - spankbang.com
   - speedporn.net
   - splash247.com
+  - sshare666.com
+  - ssshooter.com
+  - storiesonline.net
   - stratechery.com
   - streamtape.com
+  - stripchat.com
   - suki-ocean.net
+  - sumomo-ch.com
+  - supchira.com
+  - swag.live
   - sweet-pornstars.com
+  - syasinsyuu117.com
   - t0r.store
+  - taitsu-ero.com
+  - takejav.net
+  - tarelisuto.net
+  - tawawa-news.com
+  - tfgamessite.com
+  - thehun.net
   - theloadstar.com
+  - thenewstack.io
+  - thepiratebay.org
   - theporndb.net
+  - therarbg.com
+  - therarbg.to
+  - thisav.com
+  - timpodaisuki.com
   - tizam.cc
   - tizam.icu
   - tizam.ru
   - tokyolib.com
+  - toonily.com
   - torcache.net
+  - torlock.com
+  - torrent-pirat.com
+  - torrentgalaxy.info
+  - torrentico.top
+  - toshimi.top
   - tpb.party
   - trafficimage.club
+  - trahtorrent.net
+  - trashed.jp
+  - tsuyoshii.com
+  - tu.ymawv.la
+  - tubetorrent.net
   - turbobit.net
+  - twimg.com
+  - u9img.lol
+  - ukemi-no-kiwami.work
   - ul.to
+  - universalero.com
   - uploaded.net
   - uploadgig.com
+  - vep-pokers.com
+  - video-jav.net
   - vidoza.net
+  - vipergirls.to
+  - visualqueens.com
+  - vod365.net
   - voe.sx
   - wcareviews.com
+  - wechat2rss.bestblogs.dev
+  - wechat2rss.xlab.app
+  - world-of-dawkins.com
+  - wp.com
   - xbiz.com
+  - xchina.co
+  - xcity.jp
+  - xhamster.com
+  - xn--av-pk4a0c7a0gy100a2r1c.jp
+  - xn--mbkg412y3yg.com
+  - xnxx.com
+  - xtorrent.net
+  - xvideos.com
   - xxpics.org
+  - xxxclub.to
   - xxxrip.net
+  - xxxtorrent.net
+  - xxxtorrents.pro
   - xxxwebdlxxx.org
   - yesgirlz.com
   - ynot.com
+  - yoruaso.com
+  - youngxhui.top
+  - youporn.com
+  - ytimg.com
+  - zenkoku-ryoma.net

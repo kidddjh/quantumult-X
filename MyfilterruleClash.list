@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 516 (domain_keyword_set 19 + domain_suffix_set 497, deduped)
+# TOTAL: 518 (domain_keyword_set 19 + domain_suffix_set 499, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -524,3 +524,5 @@ domain_suffix_set:
   - sexynude.pics
   - indexxx.com
   - pornsites.xxx
+  - vr-avnavi.com
+  - adultblogranking.com

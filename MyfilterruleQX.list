@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleQX.list
 # UPDATED: 
 # HOST-SUFFIX: All about JAV RSS Site 
-# TOTAL: 516 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 497 unique; 517 raw rules)
+# TOTAL: 518 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 499 unique; 519 raw rules)
 
 ## ===== HOST-KEYWORD 分组 =====
 HOST-KEYWORD, BLOG.JP, NSFW
@@ -543,3 +543,7 @@ HOST-SUFFIX, HQPORNPICS.COM, NSFW
 HOST-SUFFIX, SEXYNUDE.PICS, NSFW
 HOST-SUFFIX, INDEXXX.COM, NSFW
 HOST-SUFFIX, PORNSITES.XXX, NSFW
+
+## ===== VR/パンスト专题补充（2027-01-01） =====
+HOST-SUFFIX, VR-AVNAVI.COM, NSFW
+HOST-SUFFIX, ADULTBLOGRANKING.COM, NSFW

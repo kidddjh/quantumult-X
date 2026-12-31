@@ -1,0 +1,43 @@
+# NAME: Gemini
+# AUTHOR: kidddjh
+# Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/GeminiQX.list
+# UPDATED: 2026-12-31
+# TOTAL: 34 (HOST-SUFFIX 24 + HOST 10)
+# Policy group: Gemini (create it in [policy], or override with force-policy)
+# Scope: Gemini app, AI Studio, Gemini API, NotebookLM, Code Assist, Antigravity, DeepMind, Google Labs, Stitch
+# Generic Google hosts (accounts/www/apis/googleapis) intentionally excluded
+
+HOST-SUFFIX,gemini.google.com,Gemini
+HOST-SUFFIX,gemini.google,Gemini
+HOST-SUFFIX,bard.google.com,Gemini
+HOST-SUFFIX,aistudio.google.com,Gemini
+HOST-SUFFIX,makersuite.google.com,Gemini
+HOST-SUFFIX,ai.studio,Gemini
+HOST-SUFFIX,ai.google.dev,Gemini
+HOST-SUFFIX,generativeai.google,Gemini
+HOST-SUFFIX,deepmind.google,Gemini
+HOST-SUFFIX,deepmind.com,Gemini
+HOST-SUFFIX,labs.google,Gemini
+HOST-SUFFIX,notebooklm.google.com,Gemini
+HOST-SUFFIX,notebooklm.google,Gemini
+HOST-SUFFIX,antigravity.google,Gemini
+HOST-SUFFIX,antigravity-unleash.goog,Gemini
+HOST-SUFFIX,stitch.withgoogle.com,Gemini
+HOST-SUFFIX,cloudcode-pa.googleapis.com,Gemini
+HOST-SUFFIX,generativelanguage.googleapis.com,Gemini
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,Gemini
+HOST-SUFFIX,geller-pa.googleapis.com,Gemini
+HOST-SUFFIX,developerprofiles-pa.googleapis.com,Gemini
+HOST-SUFFIX,subscriptionsfirstparty-pa.googleapis.com,Gemini
+HOST-SUFFIX,aisandbox-pa.googleapis.com,Gemini
+HOST,alkalicore-pa.clients6.google.com,Gemini
+HOST,alkalimakersuite-pa.clients6.google.com,Gemini
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
+HOST,aisandbox-pa-webchannel.clients6.google.com,Gemini
+HOST,cloudaicompanion.googleapis.com,Gemini
+HOST,daily-cloudcode-pa.googleapis.com,Gemini
+HOST,notebooklm-pa.googleapis.com,Gemini
+HOST,notebooklm.googleapis.com,Gemini
+HOST,antigravity-pa.googleapis.com,Gemini
+HOST,antigravity.googleapis.com,Gemini

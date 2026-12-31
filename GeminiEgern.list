@@ -1,0 +1,45 @@
+# NAME: Gemini (Egern)
+# AUTHOR: kidddjh
+# Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/GeminiEgern.list
+# UPDATED: 2026-12-31
+# TOTAL: 34 (domain_suffix_set 24 + domain_set 10)
+# Policy is set on the rule_set entry in the Egern profile
+# Scope: Gemini app, AI Studio, Gemini API, NotebookLM, Code Assist, Antigravity, DeepMind, Google Labs, Stitch
+# Generic Google hosts (accounts/www/apis/googleapis) intentionally excluded
+
+domain_suffix_set:
+  - gemini.google.com
+  - gemini.google
+  - bard.google.com
+  - aistudio.google.com
+  - makersuite.google.com
+  - ai.studio
+  - ai.google.dev
+  - generativeai.google
+  - deepmind.google
+  - deepmind.com
+  - labs.google
+  - notebooklm.google.com
+  - notebooklm.google
+  - antigravity.google
+  - antigravity-unleash.goog
+  - stitch.withgoogle.com
+  - cloudcode-pa.googleapis.com
+  - generativelanguage.googleapis.com
+  - proactivebackend-pa.googleapis.com
+  - robinfrontend-pa.googleapis.com
+  - geller-pa.googleapis.com
+  - developerprofiles-pa.googleapis.com
+  - subscriptionsfirstparty-pa.googleapis.com
+  - aisandbox-pa.googleapis.com
+domain_set:
+  - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients6.google.com
+  - webchannel-alkalimakersuite-pa.clients6.google.com
+  - aisandbox-pa-webchannel.clients6.google.com
+  - cloudaicompanion.googleapis.com
+  - daily-cloudcode-pa.googleapis.com
+  - notebooklm-pa.googleapis.com
+  - notebooklm.googleapis.com
+  - antigravity-pa.googleapis.com
+  - antigravity.googleapis.com

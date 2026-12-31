@@ -1,0 +1,44 @@
+# NAME: GitHub (Egern)
+# AUTHOR: kidddjh
+# Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/GithubEgern.list
+# UPDATED: 2026-12-31
+# TOTAL: 33 (domain_suffix_set 28 + domain_set 4 + domain_keyword_set 1)
+# Policy is set on the rule_set entry in the Egern profile
+# Scope: GitHub web/API/raw/assets/Pages/Copilot/Actions registry (ghcr.io)/npm
+
+domain_suffix_set:
+  - github.com
+  - github.io
+  - github.dev
+  - github.blog
+  - github.community
+  - githubstatus.com
+  - githubassets.com
+  - githubusercontent.com
+  - githubcopilot.com
+  - github.ai
+  - githubnext.com
+  - githubpreview.dev
+  - githubapp.com
+  - githubhackathon.com
+  - githubuniverse.com
+  - ghcr.io
+  - git.io
+  - dependabot.com
+  - atom.io
+  - myoctocat.com
+  - opensource.guide
+  - repo.new
+  - thegithubshop.com
+  - npmjs.com
+  - npmjs.org
+  - npm.community
+  - rawgithub.com
+  - rawgit.com
+domain_set:
+  - github-cloud.s3.amazonaws.com
+  - github-avatars.oss-cn-hongkong.aliyuncs.com
+  - github-atom-io-herokuapp-com.freetls.fastly.net
+  - github-api.arkoselabs.com
+domain_keyword_set:
+  - github

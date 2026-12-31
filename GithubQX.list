@@ -1,0 +1,41 @@
+# NAME: GitHub
+# AUTHOR: kidddjh
+# Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/GithubQX.list
+# UPDATED: 2026-12-31
+# TOTAL: 33 (HOST-SUFFIX 28 + HOST 4 + HOST-KEYWORD 1)
+# Policy group: GitHub (create it in [policy], or override with force-policy)
+# Scope: GitHub web/API/raw/assets/Pages/Copilot/Actions registry (ghcr.io)/npm
+
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,githubstatus.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,githubcopilot.com,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,githubnext.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,atom.io,GitHub
+HOST-SUFFIX,myoctocat.com,GitHub
+HOST-SUFFIX,opensource.guide,GitHub
+HOST-SUFFIX,repo.new,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
+HOST-SUFFIX,npmjs.com,GitHub
+HOST-SUFFIX,npmjs.org,GitHub
+HOST-SUFFIX,npm.community,GitHub
+HOST-SUFFIX,rawgithub.com,GitHub
+HOST-SUFFIX,rawgit.com,GitHub
+HOST,github-cloud.s3.amazonaws.com,GitHub
+HOST,github-avatars.oss-cn-hongkong.aliyuncs.com,GitHub
+HOST,github-atom-io-herokuapp-com.freetls.fastly.net,GitHub
+HOST,github-api.arkoselabs.com,GitHub
+HOST-KEYWORD,github,GitHub

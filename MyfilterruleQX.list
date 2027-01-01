@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleQX.list
 # UPDATED: 
 # HOST-SUFFIX: All about JAV RSS Site 
-# TOTAL: 617 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 595 unique + HOST 3; 618 raw rules)
+# TOTAL: 619 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 597 unique + HOST 3; 620 raw rules)
 
 ## ===== HOST-KEYWORD 分组 =====
 HOST-KEYWORD, BLOG.JP, NSFW
@@ -646,3 +646,5 @@ HOST-SUFFIX,kingbaro.com,NSFW
 HOST-SUFFIX,jusod.com,NSFW
 HOST-SUFFIX,hotjuso.com,NSFW
 HOST,jusod-cn.deed.page,NSFW
+HOST-SUFFIX,97d.org,NSFW
+HOST-SUFFIX,69r.org,NSFW

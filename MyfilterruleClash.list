@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 617 (domain_keyword_set 19 + domain_suffix_set 595 + domain_set 3, deduped)
+# TOTAL: 619 (domain_keyword_set 19 + domain_suffix_set 597 + domain_set 3, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -622,6 +622,8 @@ domain_suffix_set:
   - kingbaro.com
   - jusod.com
   - hotjuso.com
+  - 97d.org
+  - 69r.org
 domain_set:
   - niostfetish.blog.2nt.com
   - pansutoparadiso.blog.2nt.com

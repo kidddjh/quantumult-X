@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 518 (domain_keyword_set 19 + domain_suffix_set 499, deduped)
+# TOTAL: 531 (domain_keyword_set 19 + domain_suffix_set 510 + domain_set 2, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -526,3 +526,17 @@ domain_suffix_set:
   - pornsites.xxx
   - vr-avnavi.com
   - adultblogranking.com
+  - pantyhose-review.com
+  - shirohaiso.com
+  - pansto-ol-navi.com
+  - ashikoki-labo.com
+  - tights-love.com
+  - pansutomania.com
+  - avoljk.net
+  - c-fetish.com
+  - leg-lover-life.com
+  - skin4x.com
+  - fechi-zukan.com
+domain_set:
+  - niostfetish.blog.2nt.com
+  - pansutoparadiso.blog.2nt.com

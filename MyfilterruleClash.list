@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 531 (domain_keyword_set 19 + domain_suffix_set 510 + domain_set 2, deduped)
+# TOTAL: 617 (domain_keyword_set 19 + domain_suffix_set 595 + domain_set 3, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -537,6 +537,92 @@ domain_suffix_set:
   - leg-lover-life.com
   - skin4x.com
   - fechi-zukan.com
+  - mingky41.com
+  - avsogirl2.com
+  - yadongparty24.com
+  - yako13.site
+  - av19c.com
+  - wang025.com
+  - 19wiki5.org
+  - yadongtv120.com
+  - topgirl.co
+  - darkgg12.com
+  - yesgirl.net
+  - redvi89.com
+  - yagong101.com
+  - jbgirl.cc
+  - avmoa12.com
+  - ddal15.com
+  - ydmon32.com
+  - yasyadong05.tv
+  - yamoa62.top
+  - ddaltime191.com
+  - ddalpt.top
+  - jogemoa45.com
+  - avpingyou25.com
+  - xxgirl70.top
+  - jogaeparty220.com
+  - sanai33.com
+  - ggbam32.com
+  - dodogirl21.com
+  - yabam-100.com
+  - kyadong.xyz
+  - redko10.com
+  - missvod11.com
+  - ydmoa.me
+  - yaburi72.com
+  - ydnet.me
+  - xvideos-k10.com
+  - yasome.net
+  - avkorea11.com
+  - yadong12.com
+  - jotker.top
+  - ydking18.com
+  - sexwal.xyz
+  - xn--hq1bobz18ezqc.io
+  - ggonghub34.com
+  - dogjoa100.net
+  - ym-10.com
+  - xxdong46.top
+  - xn--vk1bx9yn2cose87j0yh.com
+  - kogirl.co
+  - bgu22.com
+  - avflix.co
+  - yadong25.com
+  - avjoa81.com
+  - koreanpornmovie.com
+  - povkorea.com
+  - xbbg.tv
+  - redbogo30.com
+  - avkorea6.com
+  - kgirls.net
+  - missvod10.com
+  - xxjoa54.com
+  - xn--2q1bl84a.live
+  - xrabbits.net
+  - onanibang.com
+  - ydtour103.sbs
+  - avlove31.com
+  - poomboom999.co
+  - pigav.ws
+  - avcrack.com
+  - 1004wk.com
+  - cityofbaytown.org
+  - ddal.xyz
+  - yadongtv91.com
+  - modooav16.com
+  - buska23.com
+  - ydhub15.net
+  - comein23.com
+  - yatong.co
+  - avyadong15.xyz
+  - onlysex.co
+  - redgirls.co
+  - yadong3.com
+  - kingbaro.com
+  - jusod.com
+  - hotjuso.com
 domain_set:
   - niostfetish.blog.2nt.com
   - pansutoparadiso.blog.2nt.com
+  - jusod-cn.deed.page

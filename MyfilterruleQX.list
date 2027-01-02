@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleQX.list
 # UPDATED: 
 # HOST-SUFFIX: All about JAV RSS Site 
-# TOTAL: 624 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 601 unique + HOST 4; 625 raw rules)
+# TOTAL: 643 deduped (HOST-KEYWORD 19 + HOST-SUFFIX 620 unique + HOST 4; 644 raw rules)
 
 ## ===== HOST-KEYWORD 分组 =====
 HOST-KEYWORD, BLOG.JP, NSFW
@@ -653,3 +653,22 @@ HOST-SUFFIX,ntr-ch.com,NSFW
 HOST-SUFFIX,ntrzenn.com,NSFW
 HOST-SUFFIX,tuma.jp,NSFW
 HOST,sirpent.sakura.ne.jp,NSFW
+HOST-SUFFIX,jp-foot.net,NSFW
+HOST-SUFFIX,zentai-movie.net,NSFW
+HOST-SUFFIX,black-tights.com,NSFW
+HOST-SUFFIX,foot-fetish-video-lab.com,NSFW
+HOST-SUFFIX,av-labo.com,NSFW
+HOST-SUFFIX,fetish-sale.net,NSFW
+HOST-SUFFIX,jpporn.net,NSFW
+HOST-SUFFIX,dragonimage.jp,NSFW
+HOST-SUFFIX,bdsm-mov.net,NSFW
+HOST-SUFFIX,mistress.jp,NSFW
+HOST-SUFFIX,abv.jp,NSFW
+HOST-SUFFIX,japanfetishfusion.com,NSFW
+HOST-SUFFIX,femboyjapan.com,NSFW
+HOST-SUFFIX,trannyhub.net,NSFW
+HOST-SUFFIX,lifetron.jp,NSFW
+HOST-SUFFIX,krzacg.com,NSFW
+HOST-SUFFIX,himitsu-garo.com,NSFW
+HOST-SUFFIX,aniruto.jp,NSFW
+HOST-SUFFIX,moesukebe.com,NSFW

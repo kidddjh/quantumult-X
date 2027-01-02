@@ -3,7 +3,7 @@
 # Raw: https://raw.githubusercontent.com/kidddjh/quantumult-X/refs/heads/main/MyfilterruleClash.list
 # Synced with MyfilterruleQX.list; Egern rule_set YAML format.
 # Policy is assigned in the Egern profile rule_set entry (e.g. NSFW), not in this file.
-# TOTAL: 624 (domain_keyword_set 19 + domain_suffix_set 601 + domain_set 4, deduped)
+# TOTAL: 643 (domain_keyword_set 19 + domain_suffix_set 620 + domain_set 4, deduped)
 
 domain_keyword_set:
   - blog.jp
@@ -628,6 +628,25 @@ domain_suffix_set:
   - ntr-ch.com
   - ntrzenn.com
   - tuma.jp
+  - jp-foot.net
+  - zentai-movie.net
+  - black-tights.com
+  - foot-fetish-video-lab.com
+  - av-labo.com
+  - fetish-sale.net
+  - jpporn.net
+  - dragonimage.jp
+  - bdsm-mov.net
+  - mistress.jp
+  - abv.jp
+  - japanfetishfusion.com
+  - femboyjapan.com
+  - trannyhub.net
+  - lifetron.jp
+  - krzacg.com
+  - himitsu-garo.com
+  - aniruto.jp
+  - moesukebe.com
 domain_set:
   - niostfetish.blog.2nt.com
   - pansutoparadiso.blog.2nt.com
